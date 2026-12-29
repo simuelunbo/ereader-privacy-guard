@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">전자책 리더 통신 차단</string>
+    <string name="channel">차단 상태</string>
+    <string name="notification">눌러서 VPN 상태와 차단 목록을 확인하세요.</string>
+    <string name="checking">설치된 앱 확인 중…</string>
+    <string name="no_match">차단 대상 없음</string>
+    <string name="no_match_hint">리더기 종류와 차단할 앱을 모두 확인해야 방화벽이 켜집니다.</string>
+    <string name="start_failed">차단 시작 실패</string>
+    <string name="failed">VPN 권한을 확인한 뒤 다시 시도하세요.</string>
+    <string name="denied">VPN 연결을 승인하지 않아 차단을 시작하지 않았습니다.</string>
+    <string name="running">차단 중</string>
+    <string name="off">차단 꺼짐</string>
+    <plurals name="selected">
+        <item quantity="other">%1$s · 차단 대상 %2$d개</item>
+    </plurals>
+    <string name="explain">기기 안에서 VPN이 아래 앱의 모든 통신을 막습니다. 차단한 앱에서는 구매와 동기화도 멈춥니다.</string>
+    <string name="shared">일부 시스템 서비스도 함께 차단합니다. 기기 업데이트가 멈추는 경우가 있습니다.</string>
+    <string name="start">차단 시작</string>
+    <string name="settings">VPN 설정 열기</string>
+    <string name="settings_unavailable">리더기 설정에서 VPN 연결을 확인하세요.</string>
+    <string name="automatic">기기를 켤 때 자동 차단</string>
+    <string name="hint">이 앱의 ‘항상 켜짐’을 켜세요. 다른 독서 앱에서 인터넷을 쓰려면 ‘VPN 없는 연결 차단’은 꺼 두세요.</string>
+    <string name="stop">차단을 멈추려면 ‘항상 켜짐’을 끄고 VPN 연결을 해제하세요.</string>
+    <string name="apps">차단 대상 앱</string>
+    <string name="show_packages">패키지 이름 보기</string>
+    <string name="hide_packages">패키지 이름 숨기기</string>
+    <string name="packets">차단을 시작한 뒤 목록을 열 때까지 버린 패킷 %1$d개</string>
+</resources>

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">eReader Privacy Guard</string>
+    <string name="channel">Firewall status</string>
+    <string name="notification">Tap to check the local VPN and app list.</string>
+    <string name="checking">Checking installed apps…</string>
+    <string name="no_match">No matching apps</string>
+    <string name="no_match_hint">The firewall stays off unless it recognizes the reader and finds an app to block.</string>
+    <string name="start_failed">Could not start blocking</string>
+    <string name="failed">Check VPN access and try again.</string>
+    <string name="denied">VPN access was not granted. The firewall is off.</string>
+    <string name="running">Blocking</string>
+    <string name="off">Firewall off</string>
+    <plurals name="selected">
+        <item quantity="one">%1$s · %2$d app selected</item>
+        <item quantity="other">%1$s · %2$d apps selected</item>
+    </plurals>
+    <string name="explain">A local VPN blocks all network traffic from the apps listed below. Purchases and sync in those apps will stop.</string>
+    <string name="shared">Some system services may also lose internet access, including firmware updates.</string>
+    <string name="start">Start blocking</string>
+    <string name="settings">VPN settings</string>
+    <string name="settings_unavailable">Open VPN settings on your reader to manage the connection.</string>
+    <string name="automatic">Start automatically</string>
+    <string name="hint">Turn on “Always-on VPN” for this app. Leave “Block connections without VPN” off so other reading apps stay online.</string>
+    <string name="stop">To stop blocking, turn off “Always-on VPN” and disconnect this VPN.</string>
+    <string name="apps">Selected apps</string>
+    <string name="show_packages">Show package names</string>
+    <string name="hide_packages">Hide package names</string>
+    <string name="packets">Packets dropped this session: %1$d. Reopen the list to update the count.</string>
+</resources>
